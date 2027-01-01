@@ -14,14 +14,14 @@ Public out-of-sample (OOS) calibration summaries, machine-readable endpoints (`O
 
 | Market | Live Portal | Historical Corpus | Recent Verified Out-of-Sample Benchmark | Open Machine-Readable Feeds |
 | :--- | :--- | :--- | :--- | :--- |
-| **🇦🇺 Australia Racing** | [au.trackquant.win](https://au.trackquant.win/) | `33,470` races (`324,026` runners) | `142` OOS races (`2026-12-26..27`): `#1 Win 41.5%` (vs Fav `39.4%`) · `Top-3 Cov 73.2%` | [RSS](https://au.trackquant.win/rss.xml) · [llms.txt](https://au.trackquant.win/llms.txt) · [AI/MCP](https://au.trackquant.win/ai) |
-| **🇯🇵 Japan Racing (JRA & NAR)** | [jp.trackquant.win](https://jp.trackquant.win/) | `3,726` races (`51,577` runners) | `84` OOS races (`2026-12-20..27` JRA Year-End G1): `#1 Win 35.7%` · `Top-3 Cov 60.7%` | [RSS](https://jp.trackquant.win/rss.xml) · [llms.txt](https://jp.trackquant.win/llms.txt) · [AI/MCP](https://jp.trackquant.win/ai) |
-| **🇫🇷 France Racing (PMU Galop & Trot)** | [fr.trackquant.win](https://fr.trackquant.win/) | `1,036` races (`11,922` runners) | `76` OOS races (`2026-12-17..23` PLAT): `#1 Win 23.7%` (vs Fav `22.4%`) · `Top-3 Cov 53.9%` | [RSS](https://fr.trackquant.win/rss.xml) · [llms.txt](https://fr.trackquant.win/llms.txt) · [Quinté+](https://fr.trackquant.win/quinte) |
-| **🇬🇧🇮🇪 UK & Ireland Racing** | [trackquant.co.uk](https://trackquant.co.uk/) | `10,073+` races · Free 60-day CSV (`2,013` races / `19,104` runners) | `2,013` OOS races: Odds-Free LL `1.84664` · `#1 Win 32.44%` · Expected/Actual Wins `2,013.0 / 2,014` | [60d CSV](https://trackquant.co.uk/samples/uk_60d_oos_sample.csv) · [Developers](https://trackquant.co.uk/developers) · [RSS](https://trackquant.co.uk/rss.xml) · [llms.txt](https://trackquant.co.uk/llms.txt) |
-| **🇭🇰 Hong Kong Racing** | [trackdatahk.com](https://trackdatahk.com/) | `10.3` seasons (`8,667` races / `105,810` runner records) | Pre-race SHA-256 archived cards, 3 independent rating axes (sectional speed, jockey/trainer & barrier draw, pace), free 10-season fast lookup (`/senior`, `/ask`) | [Fast Lookup](https://trackdatahk.com/senior) · [Proof](https://trackdatahk.com/proof) · [RSS](https://trackdatahk.com/rss.xml) · [llms.txt](https://trackdatahk.com/llms.txt) |
+| **🇦🇺 Australia Racing** | [au.pacequant.com](https://au.pacequant.com/) | `33,470` races (`324,026` runners) | `142` OOS races (`2026-12-26..27`): `#1 Win 41.5%` (vs Fav `39.4%`) · `Top-3 Cov 73.2%` | [RSS](https://au.pacequant.com/rss.xml) · [llms.txt](https://au.pacequant.com/llms.txt) · [AI/MCP](https://au.pacequant.com/ai) |
+| **🇯🇵 Japan Racing (JRA & NAR)** | [jp.pacequant.com](https://jp.pacequant.com/) | `3,726` races (`51,577` runners) | `84` OOS races (`2026-12-20..27` JRA Year-End G1): `#1 Win 35.7%` · `Top-3 Cov 60.7%` | [RSS](https://jp.pacequant.com/rss.xml) · [llms.txt](https://jp.pacequant.com/llms.txt) · [AI/MCP](https://jp.pacequant.com/ai) |
+| **🇫🇷 France Racing (PMU Galop & Trot)** | [fr.pacequant.com](https://fr.pacequant.com/) | `1,036` races (`11,922` runners) | `76` OOS races (`2026-12-17..23` PLAT): `#1 Win 23.7%` (vs Fav `22.4%`) · `Top-3 Cov 53.9%` | [RSS](https://fr.pacequant.com/rss.xml) · [llms.txt](https://fr.pacequant.com/llms.txt) · [Quinté+](https://fr.pacequant.com/quinte) |
+| **🇬🇧🇮🇪 UK & Ireland Racing** | [pacequant.com/uk](https://pacequant.com/uk/) | `10,073+` races · Free 60-day CSV (`2,013` races / `19,104` runners) | `2,013` OOS races: Odds-Free LL `1.84664` · `#1 Win 32.44%` · Expected/Actual Wins `2,013.0 / 2,014` | [60d CSV](https://pacequant.com/uk/samples/uk_60d_oos_sample.csv) · [Developers](https://pacequant.com/uk/developers) · [RSS](https://pacequant.com/uk/rss.xml) · [llms.txt](https://pacequant.com/uk/llms.txt) |
+| **🇭🇰 Hong Kong Racing** | [pacequant.com/hk](https://pacequant.com/hk/) | `10.3` seasons (`8,667` races / `105,810` runner records) | Pre-race SHA-256 archived cards, 3 independent rating axes (sectional speed, jockey/trainer & barrier draw, pace), free 10-season fast lookup (`/senior`, `/ask`) | [Fast Lookup](https://pacequant.com/hk/senior) · [Proof](https://pacequant.com/hk/proof) · [RSS](https://pacequant.com/hk/rss.xml) · [llms.txt](https://pacequant.com/hk/llms.txt) |
 | **🇺🇸 US NBA & MLB Simulation** | [propmonte.com](https://propmonte.com/) | 10,000-draw conditional player distributions & 2–6 pick same-game correlation | Pre-tip SHA-256 NBA Scorecard (`2026-12-27`): `65.2%` (`107/164`) on `>=58%` high-conviction calls (`219` graded, `16` DNP voids) | [NBA Board](https://propmonte.com/nba) · [2-6 Sim](https://propmonte.com/nba/tools/parlay-simulator) · [Recap](https://propmonte.com/nba/recap) · [RSS](https://propmonte.com/rss.xml) · [llms.txt](https://propmonte.com/llms.txt) |
 
-- **Global Hub & Aggregated Index**: [https://trackquant.win/](https://trackquant.win/) ([Global RSS](https://trackquant.win/rss.xml) · [Global llms.txt](https://trackquant.win/llms.txt) · [Benchmarks JSON](https://trackquant.win/api/v1/benchmarks))
+- **Global Hub & Aggregated Index**: [https://pacequant.com/](https://pacequant.com/) ([Global RSS](https://pacequant.com/rss.xml) · [Global llms.txt](https://pacequant.com/llms.txt) · [Benchmarks JSON](https://pacequant.com/api/v1/benchmarks))
 - **Dedicated UK 60-Day OOS CSV Repository**: [lrw98/uk-racing-oos-calibration-sample](https://github.com/lrw98/uk-racing-oos-calibration-sample)
 
 ---
@@ -37,7 +37,7 @@ python3 verify_live_benchmarks.py
 Or query the live Global Benchmarks JSON directly:
 
 ```bash
-curl -sS https://trackquant.win/api/v1/benchmarks | python3 -m json.tool
+curl -sS https://pacequant.com/api/v1/benchmarks | python3 -m json.tool
 ```
 
 ---
@@ -46,14 +46,14 @@ curl -sS https://trackquant.win/api/v1/benchmarks | python3 -m json.tool
 
 TrackQuant exposes an official **OpenAPI 3.1** schema and a **Remote HTTP JSON-RPC 2.0 MCP Server** with `$0` free starter keys (`300 credits/month`, unlocking Races 1–2, Race 3 member bonus, venue draw bias, and settled OOS history):
 
-- **OpenAPI 3.1 Spec**: `https://trackquant.win/api/v1/openapi.json`
-- **Remote HTTP MCP Endpoint**: `POST https://trackquant.win/api/mcp`
+- **OpenAPI 3.1 Spec**: `https://pacequant.com/api/v1/openapi.json`
+- **Remote HTTP MCP Endpoint**: `POST https://pacequant.com/api/mcp`
 - **Free $0 Starter API Key & Guides**:
-  - Claude Connectors & Remote MCP: [https://trackquant.win/ai/claude](https://trackquant.win/ai/claude)
-  - ChatGPT Custom GPT Actions: [https://trackquant.win/ai/chatgpt](https://trackquant.win/ai/chatgpt)
-  - Google Gemini Function Calling: [https://trackquant.win/ai/gemini](https://trackquant.win/ai/gemini)
-  - DeepSeek Tool Calling: [https://trackquant.win/ai/deepseek](https://trackquant.win/ai/deepseek)
-  - X Grok Audit Prompts: [https://trackquant.win/ai/grok](https://trackquant.win/ai/grok)
+  - Claude Connectors & Remote MCP: [https://pacequant.com/ai/claude](https://pacequant.com/ai/claude)
+  - ChatGPT Custom GPT Actions: [https://pacequant.com/ai/chatgpt](https://pacequant.com/ai/chatgpt)
+  - Google Gemini Function Calling: [https://pacequant.com/ai/gemini](https://pacequant.com/ai/gemini)
+  - DeepSeek Tool Calling: [https://pacequant.com/ai/deepseek](https://pacequant.com/ai/deepseek)
+  - X Grok Audit Prompts: [https://pacequant.com/ai/grok](https://pacequant.com/ai/grok)
 
 See [`mcp-config.example.json`](./mcp-config.example.json) for a copy-paste MCP client configuration.
 
@@ -61,11 +61,12 @@ See [`mcp-config.example.json`](./mcp-config.example.json) for a copy-paste MCP 
 
 ## 4. Free Interactive Research Tools (No Login Required)
 
-- **Hong Kong 10-Season Big-Text Fast Q&A**: [https://trackdatahk.com/senior](https://trackdatahk.com/senior)
-- **UK & Ireland 90+ Racecourse Empirical Draw & Going Tables**: [https://trackquant.co.uk/courses](https://trackquant.co.uk/courses)
+- **Hong Kong 10-Season Big-Text Fast Q&A**: [https://pacequant.com/hk/senior](https://pacequant.com/hk/senior)
+- **UK & Ireland 90+ Racecourse Empirical Draw & Going Tables**: [https://pacequant.com/uk/courses](https://pacequant.com/uk/courses)
 - **NBA & MLB 2–6 Pick Same-Game Correlation Simulator**: [https://propmonte.com/nba/tools/parlay-simulator](https://propmonte.com/nba/tools/parlay-simulator)
-- **60-Second Blind Fair-Odds Calibration Challenge**: [AU](https://au.trackquant.win/challenge) · [JP](https://jp.trackquant.win/challenge) · [FR](https://fr.trackquant.win/challenge)
-- **SHA-256 Pre-Race Cryptographic Proof Ledgers**: [HK](https://trackdatahk.com/proof) · [UK](https://trackquant.co.uk/proof) · [AU](https://au.trackquant.win/proof) · [JP](https://jp.trackquant.win/proof) · [FR](https://fr.trackquant.win/proof)
+- **60-Second Blind Fair-Odds Calibration Challenge**: [AU](https://au.pacequant.com/challenge) · [JP](https://jp.pacequant.com/challenge) · [FR](https://fr.pacequant.com/challenge)
+- **Public Live Level-Stakes ROI & CLV Scoreboards**: [Global Track Record](https://pacequant.com/track-record) · [HK Scoreboard](https://pacequant.com/hk/scoreboard) · [UK Scoreboard](https://pacequant.com/uk/scoreboard)
+- **SHA-256 Pre-Race Cryptographic Proof Ledgers**: [HK](https://pacequant.com/hk/proof) · [UK](https://pacequant.com/uk/proof) · [AU](https://au.pacequant.com/proof) · [JP](https://jp.pacequant.com/proof) · [FR](https://fr.pacequant.com/proof)
 
 ---
 
@@ -82,13 +83,13 @@ All portals are independent sports historical data and statistical analytics sof
 
 ## Companion Open Data Repositories
 
-- 🇬🇧 **UK & Ireland 60-Day OOS Calibration Sample (`v1.0.0`, 2,013 Races / 19,104 Runners)**: [lrw98/uk-racing-oos-calibration-sample](https://github.com/lrw98/uk-racing-oos-calibration-sample) → Live API & CSV docs: [trackquant.co.uk/developers](https://trackquant.co.uk/developers)
-- 🇭🇰 **Hong Kong 10-Season Sha Tin & Happy Valley Track/Draw/Pace Open CSV**: [lrw98/hk-racing-10season-track-draw-bias](https://github.com/lrw98/hk-racing-10season-track-draw-bias) → Live bilingual directory: [trackdatahk.com/stats](https://trackdatahk.com/stats) · [Active Horses](https://trackdatahk.com/stats/horses) · [Top Jockeys](https://trackdatahk.com/stats/jockeys)
+- 🇬🇧 **UK & Ireland 60-Day OOS Calibration Sample (`v1.0.0`, 2,013 Races / 19,104 Runners)**: [lrw98/uk-racing-oos-calibration-sample](https://github.com/lrw98/uk-racing-oos-calibration-sample) → Live API & CSV docs: [pacequant.com/uk/developers](https://pacequant.com/uk/developers)
+- 🇭🇰 **Hong Kong 10-Season Sha Tin & Happy Valley Track/Draw/Pace Open CSV**: [lrw98/hk-racing-10season-track-draw-bias](https://github.com/lrw98/hk-racing-10season-track-draw-bias) → Live bilingual directory: [pacequant.com/hk/stats](https://pacequant.com/hk/stats) · [Active Horses](https://pacequant.com/hk/stats/horses) · [Top Jockeys](https://pacequant.com/hk/stats/jockeys)
 - 🇺🇸 **PropMonte NBA & MLB 10,000-Draw Monte Carlo Benchmarks**: [lrw98/propmonte-nba-mlb-simulation-benchmarks](https://github.com/lrw98/propmonte-nba-mlb-simulation-benchmarks) → Live Terminal: [propmonte.com](https://propmonte.com)
 
 ## Official MCP Registry & Technical Publications
 
-- **Official MCP Registry**: [`io.github.lrw98/trackquant-racing-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=trackquant) — Remote Streamable HTTP endpoint `https://trackquant.win/api/mcp` (`get_oos_benchmarks` keyless, 0 credits) · [Setup Docs](https://trackquant.win/ai/mcp) · [OpenAPI 3.1](https://trackquant.win/api/v1/openapi.json)
+- **Official MCP Registry**: [`io.github.lrw98/trackquant-racing-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=trackquant) — Remote Streamable HTTP endpoint `https://pacequant.com/api/mcp` (`get_oos_benchmarks` keyless, 0 credits) · [Setup Docs](https://pacequant.com/ai/mcp) · [OpenAPI 3.1](https://pacequant.com/api/v1/openapi.json)
 - **TensorBlock MCP Directory**: [TrackQuant MCP Profile](https://tensorblock.co/mcp/servers/trackquant-win-ai-mcp-bc82dd6b)
 - **Technical Write-up (Dev.to)**: [Why 90% of Sports Betting Models Fail Out-of-Sample: Lessons from 150,000+ Calibrated Horse Races](https://dev.to/trackquant/why-90-of-sports-betting-models-fail-out-of-sample-lessons-from-150000-calibrated-horse-races-1ffl)
 - **Direct 60-Day UK/IE Calibration CSV (`v1.0.0`)**: [`uk_60d_oos_sample.csv`](https://github.com/lrw98/uk-racing-oos-calibration-sample/releases/download/v1.0.0/uk_60d_oos_sample.csv)

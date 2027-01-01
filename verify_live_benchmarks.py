@@ -8,13 +8,13 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ENDPOINTS = [
-    ("Global Hub Benchmarks JSON", "https://trackquant.win/api/v1/benchmarks", "json"),
-    ("Global Hub llms.txt", "https://trackquant.win/llms.txt", "text"),
-    ("AU TrackQuant RSS", "https://au.trackquant.win/rss.xml", "xml"),
-    ("JP TrackQuant RSS", "https://jp.trackquant.win/rss.xml", "xml"),
-    ("FR TrackQuant RSS", "https://fr.trackquant.win/rss.xml", "xml"),
-    ("UK TrackQuant RSS", "https://trackquant.co.uk/rss.xml", "xml"),
-    ("HK TrackData RSS", "https://trackdatahk.com/rss.xml", "xml"),
+    ("Global Hub Benchmarks JSON", "https://pacequant.com/api/v1/benchmarks", "json"),
+    ("Global Hub llms.txt", "https://pacequant.com/llms.txt", "text"),
+    ("AU TrackQuant RSS", "https://au.pacequant.com/rss.xml", "xml"),
+    ("JP TrackQuant RSS", "https://jp.pacequant.com/rss.xml", "xml"),
+    ("FR TrackQuant RSS", "https://fr.pacequant.com/rss.xml", "xml"),
+    ("UK TrackQuant RSS", "https://pacequant.com/uk/rss.xml", "xml"),
+    ("HK TrackData RSS", "https://pacequant.com/hk/rss.xml", "xml"),
     ("US PropMonte RSS", "https://propmonte.com/rss.xml", "xml"),
 ]
 

@@ -2,7 +2,7 @@
   "mcpServers": {
     "trackquant": {
       "transport": "http",
-      "url": "https://trackquant.win/api/mcp",
+      "url": "https://pacequant.com/api/mcp",
       "headers": {
         "Authorization": "Bearer YOUR_FREE_TRACKQUANT_API_KEY"
       }
