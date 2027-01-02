@@ -1,10 +1,24 @@
 {
   "mcpServers": {
-    "trackquant": {
+    "pacequant": {
       "transport": "streamable-http",
       "url": "https://pacequant.com/api/mcp",
       "headers": {
-        "Authorization": "Bearer YOUR_FREE_TRACKQUANT_API_KEY"
+        "Authorization": "Bearer YOUR_TQ_LIVE_API_KEY"
+      }
+    },
+    "pacequant-uk": {
+      "transport": "streamable-http",
+      "url": "https://pacequant.com/uk/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_TQUK_LIVE_API_KEY"
+      }
+    },
+    "pacequant-hk": {
+      "transport": "streamable-http",
+      "url": "https://pacequant.com/hk/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_TDHK_LIVE_API_KEY"
       }
     }
   }
